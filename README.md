@@ -39,11 +39,11 @@ DSA-Problem-Solving--Java/
 
 ## Daily Log
 
-| Date | Problems Solved |
-| --- | --- |
-| [15.12.2026](./Daily%20Tasks/15.12.2026) | `Average.java`, `Currency.java`, `interest.java`, `Salary.java`, `student.java` |
-| [16.12.2026](./Daily%20Coding%20Practice/16.12.2026) | `alpha.java`, `DoWhile.java`, `factorial.java`, `Fibonacci.java`, `NumberCrunching.java`, `Practice.java`, `prime.java`, `sum.java`, `Switchcase.java` |
-| [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | `Array.java`, `ContinueBreak.java`, `ElementArray.java`, `Math.java`, `MathFunction.java`, `Palindrome.java`, `UserArray.java` |
+| Date | Category | Problems Solved |
+| --- | --- | --- |
+| [15.12.2026](./Daily%20Tasks/15.12.2026) | Daily Tasks | `Average.java`, `Currency.java`, `interest.java`, `Salary.java`, `student.java` |
+| [16.12.2026](./Daily%20Coding%20Practice/16.12.2026) | Daily Coding Practice | `alpha.java`, `DoWhile.java`, `factorial.java`, `Fibonacci.java`, `NumberCrunching.java`, `Practice.java`, `prime.java`, `sum.java`, `Switchcase.java` |
+| [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | Daily Coding Practice | `Array.java`, `ContinueBreak.java`, `ElementArray.java`, `Math.java`, `MathFunction.java`, `Palindrome.java`, `UserArray.java` |
 
 ## Running a Solution
 
