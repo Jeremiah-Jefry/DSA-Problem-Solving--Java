@@ -1,10 +1,10 @@
 public class ContinueBreak {
     public static void main(String[] args) {
-        System.out.println("Printing even numbers from 1 to 20 (stopping if number > 12):");
+        System.out.println("Printing even numbers from 1 to 10 (stopping if number > 7):");
 
-        for (int i = 1; i <= 20; i++) {
+        for (int i = 1; i <= 10; i++) {
 
-            if (i > 12) {
+            if (i > 7) {
                 System.out.println("\nReached limit (> 12). Stopping loop.");
                 break;
             }
