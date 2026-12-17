@@ -4,26 +4,33 @@ A daily log of technical problem-solving and Data Structures & Algorithms (DSA) 
 
 ## Structure
 
-Solutions are organized into daily folders using the `DD.MM.YYYY` format:
+Solutions are organized into daily folders under `Daily Coding Practice/` using the `DD.MM.YYYY` format:
 
 ```text
 DSA-Problem-Solving--Java/
-├── 15.12.2026/
-│   ├── Average.java
-│   ├── Currency.java
-│   ├── interest.java
-│   ├── Salary.java
-│   └── student.java
-├── 16.12.2026/
-│   ├── alpha.java
-│   ├── DoWhile.java
-│   ├── factorial.java
-│   ├── Fibonacci.java
-│   ├── NumberCrunching.java
-│   ├── Practice.java
-│   ├── prime.java
-│   ├── sum.java
-│   └── Switchcase.java
+├── Daily Coding Practice/
+│   ├── 15.12.2026/
+│   │   ├── Average.java
+│   │   ├── Currency.java
+│   │   ├── interest.java
+│   │   ├── Salary.java
+│   │   └── student.java
+│   ├── 16.12.2026/
+│   │   ├── alpha.java
+│   │   ├── DoWhile.java
+│   │   ├── factorial.java
+│   │   ├── Fibonacci.java
+│   │   ├── NumberCrunching.java
+│   │   ├── Practice.java
+│   │   ├── prime.java
+│   │   ├── sum.java
+│   │   └── Switchcase.java
+│   └── 17.12.2026/
+│       ├── ContinueBreak.java
+│       ├── Math.java
+│       ├── MathFunction.java
+│       └── Palindrome.java
+├── Daily Tasks/
 └── README.md
 ```
 
@@ -31,12 +38,13 @@ DSA-Problem-Solving--Java/
 
 | Date | Problems Solved |
 | --- | --- |
-| [15.12.2026](./15.12.2026) | `Average.java`, `Currency.java`, `interest.java`, `Salary.java`, `student.java` |
-| [16.12.2026](./16.12.2026) | `alpha.java`, `DoWhile.java`, `factorial.java`, `Fibonacci.java`, `NumberCrunching.java`, `Practice.java`, `prime.java`, `sum.java`, `Switchcase.java` |
+| [15.12.2026](./Daily%20Coding%20Practice/15.12.2026) | `Average.java`, `Currency.java`, `interest.java`, `Salary.java`, `student.java` |
+| [16.12.2026](./Daily%20Coding%20Practice/16.12.2026) | `alpha.java`, `DoWhile.java`, `factorial.java`, `Fibonacci.java`, `NumberCrunching.java`, `Practice.java`, `prime.java`, `sum.java`, `Switchcase.java` |
+| [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | `ContinueBreak.java`, `Math.java`, `MathFunction.java`, `Palindrome.java` |
 
 ## Running a Solution
 
 ```bash
-javac 16.12.2026/Fibonacci.java
-java -cp 16.12.2026 Fibonacci
+javac "Daily Coding Practice/16.12.2026/Fibonacci.java"
+java -cp "Daily Coding Practice/16.12.2026" Fibonacci
 ```
