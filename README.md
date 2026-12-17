@@ -4,17 +4,11 @@ A daily log of technical problem-solving and Data Structures & Algorithms (DSA) 
 
 ## Structure
 
-Solutions are organized into daily folders under `Daily Coding Practice/` using the `DD.MM.YYYY` format:
+Solutions are organized into daily folders under `Daily Coding Practice/` and `Daily Tasks/` using the `DD.MM.YYYY` format:
 
 ```text
 DSA-Problem-Solving--Java/
 ├── Daily Coding Practice/
-│   ├── 15.12.2026/
-│   │   ├── Average.java
-│   │   ├── Currency.java
-│   │   ├── interest.java
-│   │   ├── Salary.java
-│   │   └── student.java
 │   ├── 16.12.2026/
 │   │   ├── alpha.java
 │   │   ├── DoWhile.java
@@ -34,6 +28,12 @@ DSA-Problem-Solving--Java/
 │       ├── Palindrome.java
 │       └── UserArray.java
 ├── Daily Tasks/
+│   └── 15.12.2026/
+│       ├── Average.java
+│       ├── Currency.java
+│       ├── interest.java
+│       ├── Salary.java
+│       └── student.java
 └── README.md
 ```
 
@@ -41,7 +41,7 @@ DSA-Problem-Solving--Java/
 
 | Date | Problems Solved |
 | --- | --- |
-| [15.12.2026](./Daily%20Coding%20Practice/15.12.2026) | `Average.java`, `Currency.java`, `interest.java`, `Salary.java`, `student.java` |
+| [15.12.2026](./Daily%20Tasks/15.12.2026) | `Average.java`, `Currency.java`, `interest.java`, `Salary.java`, `student.java` |
 | [16.12.2026](./Daily%20Coding%20Practice/16.12.2026) | `alpha.java`, `DoWhile.java`, `factorial.java`, `Fibonacci.java`, `NumberCrunching.java`, `Practice.java`, `prime.java`, `sum.java`, `Switchcase.java` |
 | [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | `Array.java`, `ContinueBreak.java`, `ElementArray.java`, `Math.java`, `MathFunction.java`, `Palindrome.java`, `UserArray.java` |
 
