@@ -1,0 +1,53 @@
+Technical Training (17.12.2026)
+
+Break and Continue
+
+Using Break and continue get input from 1 to 10 skip all odd number and break at 7
+
+Math functions built in functions
+
+Square
+Power
+Absolute
+Max
+Min
+Ceil
+floor
+round 	
+Max
+min
+
+big decimal and rounding mode
+
+Palindrome Number 
+
+get a input use number crunching and check whether the inpur is palindrome or not 
+
+Number Crunching problems for task
+
+
+Arrays
+the full concepts of arrays 
+
+why the index of array starts with 0 
+base memory address concepts in array
+
+target = base address +  index * height
+
+array is a fixed memory datatype
+
+the array only contains the base address of the elements 
+
+
+time and space complexity 
+auxiliary space
+
+2D Arrays (Matrix)
+Multi D Array
+Jacked Array
+
+Nested Loop for array elements
+
+
+
+insitiate a 2D array and get a target value from the user and iterate through the 2Darray and if the value s in the array print the value along found if not print not found 

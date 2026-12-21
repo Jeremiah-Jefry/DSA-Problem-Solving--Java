@@ -1,0 +1,29 @@
+Technical Training (16.12.2026)
+
+Types Of compiler
+Types of Operators in Java
+
+Arithmetic
+Logical
+Ternary
+Bitwise
+
+Operator Precedence
+Associativity
+
+Conditional Statements..
+
+if-else ladder
+Switch Case
+
+Loops
+for
+while
+do while
+enhanced for
+
+infinite loop
+
+number Crunching
+
+Code to get an integer input from the user and identify the number of digits in the input also display the digits sperately

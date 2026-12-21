@@ -1,0 +1,98 @@
+Technical Training (15.12.2026)
+
+
+low - level and high - level
+
+
+Procedural Language
+Why OOPs over Procedural Language
+
+
+is JAVA purely object oriented programming language....
+
+
+JDK-JRE-JVM
+
+
+.java code - complier - bytecode or .Class file - machine code (Binary)
+This everything happens in the JVM
+
+
+Java - complier + interpreter 
+
+
+
+Data - Types
+Primitive and non-primitive types 
+
+byte values and the range of the data types (byte, short, int, float, double, short, long, char)
+
+
+variable
+types of variable 
+local
+Static
+instance
+
+
+Flow of Execution in Python and Java....
+in the source code 
+
+
+Access specifiers in Classes
+Public
+private
+Protected
+Default(Package Private)
+
+
+
+basic Structure or the bare minimum code for a java file 
+void
+String []
+class
+main function 
+Access specifier 
+args
+Static
+
+
+Static comes with the class file initialised only once (initialise Backend working....(Memory Allocation))
+
+Block - {}
+Constructor Concepts 
+
+
+CODE:
+public class Main{
+  static{
+    System.out.println("Static Block");
+  }
+
+  static void display(){
+    System.out.println("Static Function");
+  }
+
+  Main(){
+    System.out.println("Constructor");
+  }
+  
+  static int i = 5;
+  public static void main (String[] args){
+    Main m = new Main();
+    System.out.println(i);
+  }
+}
+
+
+
+Scanner 
+typecasting
+Basic IO in Java 
+	
+
+
+
+
+
+
