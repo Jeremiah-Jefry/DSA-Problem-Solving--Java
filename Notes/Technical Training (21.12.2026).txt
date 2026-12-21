@@ -3,3 +3,59 @@ Technical Training (21.12.2026)
 Started With Assessment(Array Rotation & Spiral Matrix)
 
 
+Spiral Matrix
+[1,2,3]
+[4,5,6]
+[7,8,9]
+
+1-2-3-6-9-8-7-4-5
+
+Memory Allocation
+4 types in Java
+
+meta space - class level all information 
+class name static variable static functions...
+
+
+Native memory space - implementation  os code of c and c++ through JVM
+
+Stack 
+
+heap
+
+PC Register  - Tread Information
+
+Garbage Collection in Java
+
+
+Constructor - creates the space allocation
+Destructor - frees the space allocation 
+
+
+for automatically removing freeing the space allocation the garbage collection concept of Java is used 
+
+
+String Data type in Java
+
+sequence of Characters
+String buffer or builder - mutable string
+
+strings are immutable in Java
+
+string is stored in heap
+
+string constant pool in heap is used to store all the strings 
+
+
+
+
+2 types of string initiation 
+direct initiation - String literal 
+
+by using object creation string can also be created 
+
+
+String literal checks for the string in the heap before writing it but in object creation like using the new () it directly stores the string without checking already existing 
+
+
+

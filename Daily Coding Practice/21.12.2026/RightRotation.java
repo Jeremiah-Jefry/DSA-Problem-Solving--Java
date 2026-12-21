@@ -1,7 +1,7 @@
 import java.util.Arrays;
 
 public class RightRotation {
-    public static void main(String[] args) {
+    public static void main(StringDemo[] args) {
 
         int[] arr = { 10, 20, 30, 40, 50 };
         int k = 2;
