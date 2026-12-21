@@ -19,16 +19,19 @@ DSA-Problem-Solving--Java/
 │   │   ├── prime.java
 │   │   ├── sum.java
 │   │   └── Switchcase.java
-│   └── 17.12.2026/
-│       ├── Array.java
-│       ├── ContinueBreak.java
-│       ├── ElementArray.java
-│       ├── Math.java
-│       ├── MathFunction.java
-│       ├── Palindrome.java
-│       ├── Search.java
-│       ├── TwoDArray.java
-│       └── UserArray.java
+│   ├── 17.12.2026/
+│   │   ├── Array.java
+│   │   ├── ContinueBreak.java
+│   │   ├── ElementArray.java
+│   │   ├── Math.java
+│   │   ├── MathFunction.java
+│   │   ├── Palindrome.java
+│   │   ├── Search.java
+│   │   ├── TwoDArray.java
+│   │   └── UserArray.java
+│   └── 21.12.2026/
+│       ├── RightRotation.java
+│       └── SpiralMatrix.java
 ├── Daily Tasks/
 │   ├── 15.12.2026/
 │   │   ├── Average.java
@@ -56,6 +59,7 @@ DSA-Problem-Solving--Java/
 | [16.12.2026](./Daily%20Coding%20Practice/16.12.2026) | Daily Coding Practice | `alpha.java`, `DoWhile.java`, `factorial.java`, `Fibonacci.java`, `NumberCrunching.java`, `Practice.java`, `prime.java`, `sum.java`, `Switchcase.java` |
 | [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | Daily Coding Practice | `Array.java`, `ContinueBreak.java`, `ElementArray.java`, `Math.java`, `MathFunction.java`, `Palindrome.java`, `Search.java`, `TwoDArray.java`, `UserArray.java` |
 | [19.12.2026](./Daily%20Tasks/19.12.2026) | Daily Tasks | `DiagonalSum.java`, `MatrixInverse.java`, `MinMaxArray.java`, `MoveZeroes.java`, `RotateArray.java`, `RowSumAndProduct.java`, `SecondMinMaxArray.java`, `TransposeMatrix.java` |
+| [21.12.2026](./Daily%20Coding%20Practice/21.12.2026) | Daily Coding Practice | `RightRotation.java`, `SpiralMatrix.java` |
 
 ## Running a Solution
 
