@@ -58,4 +58,10 @@ by using object creation string can also be created
 String literal checks for the string in the heap before writing it but in object creation like using the new () it directly stores the string without checking already existing 
 
 
+built in fuctions in String 
+string buffer 
+String builder 
+
+
+
 
