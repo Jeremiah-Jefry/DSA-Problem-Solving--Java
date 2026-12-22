@@ -1,0 +1,17 @@
+Technical Training (22.12.2026)
+
+String Builder vs String buffer 
+
+Synchronous 
+threading Concept 
+Mutability 
+execution time 
+
+Built-in Functions of String and String Buffer
+
+the string builder and string buffer using new keyword
+
+StringBuilder <Variable name> =  new StringBuilder(<The String Value>);
+
+
+

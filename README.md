@@ -29,10 +29,17 @@ DSA-Problem-Solving--Java/
 │   │   ├── Search.java
 │   │   ├── TwoDArray.java
 │   │   └── UserArray.java
-│   └── 21.12.2026/
-│       ├── RightRotation.java
-│       ├── SpiralMatrix.java
-│       └── StringDemo.java
+│   ├── 21.12.2026/
+│   │   ├── RightRotation.java
+│   │   ├── SpiralMatrix.java
+│   │   ├── StringDemo.java
+│   │   └── StringReverse.java
+│   └── 22.12.2026/
+│       ├── Builtin.java
+│       ├── RemoveDuplicates.java
+│       ├── StringRotationCheck.java
+│       ├── ToggleCase.java
+│       └── WordCount.java
 ├── Daily Tasks/
 │   ├── 15.12.2026/
 │   │   ├── Average.java
@@ -65,8 +72,9 @@ DSA-Problem-Solving--Java/
 | [16.12.2026](./Daily%20Coding%20Practice/16.12.2026) | Daily Coding Practice | `alpha.java`, `DoWhile.java`, `factorial.java`, `Fibonacci.java`, `NumberCrunching.java`, `Practice.java`, `prime.java`, `sum.java`, `Switchcase.java` |
 | [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | Daily Coding Practice | `Array.java`, `ContinueBreak.java`, `ElementArray.java`, `Math.java`, `MathFunction.java`, `Palindrome.java`, `Search.java`, `TwoDArray.java`, `UserArray.java` |
 | [19.12.2026](./Daily%20Tasks/19.12.2026) | Daily Tasks | `DiagonalSum.java`, `MatrixInverse.java`, `MinMaxArray.java`, `MoveZeroes.java`, `RotateArray.java`, `RowSumAndProduct.java`, `SecondMinMaxArray.java`, `TransposeMatrix.java` |
-| [21.12.2026](./Daily%20Coding%20Practice/21.12.2026) | Daily Coding Practice | `RightRotation.java`, `SpiralMatrix.java`, `StringDemo.java` |
+| [21.12.2026](./Daily%20Coding%20Practice/21.12.2026) | Daily Coding Practice | `RightRotation.java`, `SpiralMatrix.java`, `StringDemo.java`, `StringReverse.java` |
 | [21.12.2026](./Daily%20Tasks/21.12.2026) | Daily Tasks | `DnaStorage.java`, `Titlecase.java`, `ValidAnagram.java`, `Wordle.java` |
+| [22.12.2026](./Daily%20Coding%20Practice/22.12.2026) | Daily Coding Practice | `Builtin.java`, `RemoveDuplicates.java`, `StringRotationCheck.java`, `ToggleCase.java`, `WordCount.java` |
 
 ## Running a Solution
 

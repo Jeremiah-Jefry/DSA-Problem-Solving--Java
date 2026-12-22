@@ -23,7 +23,7 @@ Stack
 
 heap
 
-PC Register  - Tread Information
+PC Register  - Tread Information  (PC- Program Counter)
 
 Garbage Collection in Java
 
