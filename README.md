@@ -40,15 +40,20 @@ DSA-Problem-Solving--Java/
 │   │   ├── interest.java
 │   │   ├── Salary.java
 │   │   └── student.java
-│   └── 19.12.2026/
-│       ├── DiagonalSum.java
-│       ├── MatrixInverse.java
-│       ├── MinMaxArray.java
-│       ├── MoveZeroes.java
-│       ├── RotateArray.java
-│       ├── RowSumAndProduct.java
-│       ├── SecondMinMaxArray.java
-│       └── TransposeMatrix.java
+│   ├── 19.12.2026/
+│   │   ├── DiagonalSum.java
+│   │   ├── MatrixInverse.java
+│   │   ├── MinMaxArray.java
+│   │   ├── MoveZeroes.java
+│   │   ├── RotateArray.java
+│   │   ├── RowSumAndProduct.java
+│   │   ├── SecondMinMaxArray.java
+│   │   └── TransposeMatrix.java
+│   └── 21.12.2026/
+│       ├── DnaStorage.java
+│       ├── Titlecase.java
+│       ├── ValidAnagram.java
+│       └── Wordle.java
 └── README.md
 ```
 
@@ -61,6 +66,7 @@ DSA-Problem-Solving--Java/
 | [17.12.2026](./Daily%20Coding%20Practice/17.12.2026) | Daily Coding Practice | `Array.java`, `ContinueBreak.java`, `ElementArray.java`, `Math.java`, `MathFunction.java`, `Palindrome.java`, `Search.java`, `TwoDArray.java`, `UserArray.java` |
 | [19.12.2026](./Daily%20Tasks/19.12.2026) | Daily Tasks | `DiagonalSum.java`, `MatrixInverse.java`, `MinMaxArray.java`, `MoveZeroes.java`, `RotateArray.java`, `RowSumAndProduct.java`, `SecondMinMaxArray.java`, `TransposeMatrix.java` |
 | [21.12.2026](./Daily%20Coding%20Practice/21.12.2026) | Daily Coding Practice | `RightRotation.java`, `SpiralMatrix.java`, `StringDemo.java` |
+| [21.12.2026](./Daily%20Tasks/21.12.2026) | Daily Tasks | `DnaStorage.java`, `Titlecase.java`, `ValidAnagram.java`, `Wordle.java` |
 
 ## Running a Solution
 
