@@ -56,11 +56,18 @@ DSA-Problem-Solving--Java/
 │   │   ├── RowSumAndProduct.java
 │   │   ├── SecondMinMaxArray.java
 │   │   └── TransposeMatrix.java
-│   └── 21.12.2026/
-│       ├── DnaStorage.java
-│       ├── Titlecase.java
-│       ├── ValidAnagram.java
-│       └── Wordle.java
+│   ├── 21.12.2026/
+│   │   ├── DnaStorage.java
+│   │   ├── Titlecase.java
+│   │   ├── ValidAnagram.java
+│   │   └── Wordle.java
+│   └── 22.12.2026/
+│       ├── CountDigits.java
+│       ├── CountSpecialCharacters.java
+│       ├── OnlyAlphabetsCheck.java
+│       ├── OnlyNumbersCheck.java
+│       ├── ValidateEmail.java
+│       └── ValidateMobileNumber.java
 └── README.md
 ```
 
@@ -75,6 +82,7 @@ DSA-Problem-Solving--Java/
 | [21.12.2026](./Daily%20Coding%20Practice/21.12.2026) | Daily Coding Practice | `RightRotation.java`, `SpiralMatrix.java`, `StringDemo.java`, `StringReverse.java` |
 | [21.12.2026](./Daily%20Tasks/21.12.2026) | Daily Tasks | `DnaStorage.java`, `Titlecase.java`, `ValidAnagram.java`, `Wordle.java` |
 | [22.12.2026](./Daily%20Coding%20Practice/22.12.2026) | Daily Coding Practice | `Builtin.java`, `RemoveDuplicates.java`, `StringRotationCheck.java`, `ToggleCase.java`, `WordCount.java` |
+| [22.12.2026](./Daily%20Tasks/22.12.2026) | Daily Tasks | `CountDigits.java`, `CountSpecialCharacters.java`, `OnlyAlphabetsCheck.java`, `OnlyNumbersCheck.java`, `ValidateEmail.java`, `ValidateMobileNumber.java` |
 
 ## Running a Solution
 
